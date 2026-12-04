@@ -1,5 +1,5 @@
 # AI service domains for Clash
-# Updated: 2026-11-27
+# Updated: 2026-12-04
 # Notes:
 # - "openrouter" is treated as OpenRouter.
 # - This list is intentionally conservative: core product/API domains first,
@@ -46,6 +46,7 @@ DOMAIN-SUFFIX,claudepages.dev
 # Google AI / Gemini
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
@@ -164,6 +165,7 @@ DOMAIN-SUFFIX,huggingface.co
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,midjourney.com
@@ -201,7 +203,8 @@ DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 
-# Agent developer context
+# Agent developer context and registry
+DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,context7.com
 
 # Windsurf / Codeium
