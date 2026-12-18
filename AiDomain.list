@@ -1,5 +1,5 @@
 # AI service domains for Clash
-# Updated: 2026-12-11
+# Updated: 2026-12-18
 # Notes:
 # - "openrouter" is treated as OpenRouter.
 # - This list is intentionally conservative: core product/API domains first,
@@ -48,6 +48,7 @@ DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN,g.ai
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
@@ -76,9 +77,13 @@ DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,aiplatform.googleapis.com
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,antigravity.googleapis.com
 DOMAIN-SUFFIX,antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity-unleash.goog
@@ -91,8 +96,11 @@ DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,geller-pa.googleapis.com
 DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,aida.googleapis.com
@@ -214,6 +222,7 @@ DOMAIN-SUFFIX,v0.dev
 # Agent developer context and registry
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,context7.com
+DOMAIN-SUFFIX,exa.ai
 
 # Devin Desktop / Windsurf / Codeium
 DOMAIN-SUFFIX,windsurf.com
