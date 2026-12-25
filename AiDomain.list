@@ -1,5 +1,5 @@
 # AI service domains for Clash
-# Updated: 2026-12-18
+# Updated: 2026-12-25
 # Notes:
 # - "openrouter" is treated as OpenRouter.
 # - This list is intentionally conservative: core product/API domains first,
@@ -50,6 +50,7 @@ DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,gemma.ai
 DOMAIN,g.ai
 DOMAIN-SUFFIX,ai.google.dev
+DOMAIN,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,gemini.google
@@ -132,6 +133,7 @@ DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,origin-tracker.githubusercontent.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,api.mcp.github.com
 DOMAIN,default.exp-tas.com
 DOMAIN,collector.github.com
 DOMAIN-SUFFIX,copilot-reports.github.com
@@ -212,6 +214,8 @@ DOMAIN-SUFFIX,deepwiki.com
 DOMAIN-SUFFIX,deepwiki.org
 DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,auth.lovable.app
+DOMAIN,cdn.gpteng.co
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,stackblitz.com
@@ -223,6 +227,8 @@ DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,context7.com
 DOMAIN-SUFFIX,exa.ai
+DOMAIN-SUFFIX,jina.ai
+DOMAIN-SUFFIX,tavily.com
 
 # Devin Desktop / Windsurf / Codeium
 DOMAIN-SUFFIX,windsurf.com
